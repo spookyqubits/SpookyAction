@@ -1,9 +1,11 @@
 # Spooky Action · SpookyQubits
 
-Collection 04: short classroom activities about quantum correlations. Play **Ghost Trio first, then Ghost Twins**. Both games support Solo mode and private Pass & Play turns on one shared phone. They use a softened red, blue, purple, and cream SpookyQubits palette.
+Spooky Action is a collection of short classroom activities about Bell games and quantum correlations. Play **Ghost Trio first, then Ghost Twins**. Both games support Solo mode and private Pass & Play turns on one shared phone.
 
-- **Ghost Trio** (`games/ghost-trio/`): three-player GHZ challenge. Build and lock a local response plan, audit all four question cases, and compare with the ideal GHZ joint distribution.
-- **Ghost Twins** (`games/ghost-twins/`): two-player CHSH challenge. Compare the four-case plan audit with sampled quantum-model outcomes, then use the classroom lab to explore fresh random batches and finite-sample variation.
+[Open Spooky Action](https://spookyqubits.github.io/SpookyAction/) · [Find SpookyQubits classroom resources](https://spookyqubits.com/educators.html)
+
+- [Play Ghost Trio](https://spookyqubits.github.io/SpookyAction/games/ghost-trio/), a three-player GHZ challenge. Build and lock a local response plan, audit all four question cases, and compare with the ideal GHZ joint distribution. [Printable facilitator guide](https://spookyqubits.github.io/SpookyAction/games/ghost-trio/guide.html)
+- [Play Ghost Twins](https://spookyqubits.github.io/SpookyAction/games/ghost-twins/), a two-player CHSH challenge. Compare the four-case plan audit with sampled quantum-model outcomes, then use the classroom lab to explore fresh random batches and finite-sample variation. [Printable facilitator guide](https://spookyqubits.github.io/SpookyAction/games/ghost-twins/guide.html)
 
 Each game includes a printable facilitator guide, an exact strategy enumeration, a question about common misconceptions, optional random-batch statistics, and browser-local saved progress. Private screens are covered on reload. No accounts, ads, analytics, external libraries, or network requests are needed to play. Different phones do not share a live session.
 
