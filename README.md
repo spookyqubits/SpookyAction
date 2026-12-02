@@ -1,6 +1,6 @@
 # Spooky Action · SpookyQubits
 
-Spooky Action is a collection of short classroom activities about Bell games and quantum correlations. Play **Ghost Trio first, then Ghost Twins**. Both games support Solo mode and private Pass & Play turns on one shared phone.
+Spooky Action is a collection of short classroom activities about Bell games and quantum correlations. Play **Ghost Trio first, then Ghost Twins**. Both games support Solo mode and private Pass & Play turns on one shared phone. They use a softened red, blue, purple, and cream SpookyQubits palette.
 
 [Open Spooky Action](https://spookyqubits.github.io/SpookyAction/) · [Find SpookyQubits classroom resources](https://spookyqubits.com/educators.html)
 
